@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-09T14:18:31+07:00",
+  "updated_at": "2026-12-09T14:25:01+07:00",
   "produksi": {
-    "aktif": true,
+    "aktif": false,
     "judul": "Kiko si Wombat — Perbaikan Sinkronisasi Teks",
-    "tahap": "Editing",
-    "keterangan": "Timing kata diganti stempel waktu asli dari audio voiceover (transkripsi Whisper)"
+    "tahap": "Selesai",
+    "keterangan": "Timing teks sudah sinkron voiceover (uji 5 titik frame lolos) & terkirim ke Alan"
   },
   "agen": {
     "editor": {
-      "status": "bekerja",
-      "aktivitas": "Memperbaiki timing headline agar pas dengan voiceover"
+      "status": "siaga",
+      "aktivitas": "Perbaikan sinkronisasi selesai — timing per kata asli dari audio"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu versi sinkron untuk dibandingkan"
+      "aktivitas": "Menunggu penilaian Alan + pilihan musik (A/B/tanpa)",
+      "menungguACC": true
     },
     "asisten": {
       "status": "siaga",
@@ -38,6 +39,11 @@
   },
   "log": [
     {
+      "jam": "14:25",
+      "agen": "editor",
+      "teks": "Sinkronisasi teks SELESAI: 78 kata dipetakan ke timestamp asli, uji frame 5 titik lolos"
+    },
+    {
       "jam": "14:18",
       "agen": "editor",
       "teks": "Perbaikan sinkronisasi teks dimulai — pakai timing asli per kata dari audio"
@@ -46,11 +52,6 @@
       "jam": "14:12",
       "agen": "editor",
       "teks": "Remake Kiko gaya motion SELESAI (render 2D cuma ±3 menit) — terkirim ke Alan"
-    },
-    {
-      "jam": "14:02",
-      "agen": "editor",
-      "teks": "Mulai remake Kiko versi motion-graphics (referensi IG regas.motion)"
     }
   ]
 }
