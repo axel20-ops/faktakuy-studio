@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-09T14:12:14+07:00",
+  "updated_at": "2026-12-09T14:18:31+07:00",
   "produksi": {
-    "aktif": false,
-    "judul": "Kiko si Wombat — Remake Gaya Motion",
-    "tahap": "Selesai",
-    "keterangan": "Remake gaya motion selesai & terkirim ke Alan untuk dibandingkan"
+    "aktif": true,
+    "judul": "Kiko si Wombat — Perbaikan Sinkronisasi Teks",
+    "tahap": "Editing",
+    "keterangan": "Timing kata diganti stempel waktu asli dari audio voiceover (transkripsi Whisper)"
   },
   "agen": {
     "editor": {
-      "status": "siaga",
-      "aktivitas": "Remake gaya motion selesai"
+      "status": "bekerja",
+      "aktivitas": "Memperbaiki timing headline agar pas dengan voiceover"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu penilaian Alan atas remake + pilihan musik",
-      "menungguACC": true
+      "aktivitas": "Menunggu versi sinkron untuk dibandingkan"
     },
     "asisten": {
       "status": "siaga",
@@ -39,6 +38,11 @@
   },
   "log": [
     {
+      "jam": "14:18",
+      "agen": "editor",
+      "teks": "Perbaikan sinkronisasi teks dimulai — pakai timing asli per kata dari audio"
+    },
+    {
       "jam": "14:12",
       "agen": "editor",
       "teks": "Remake Kiko gaya motion SELESAI (render 2D cuma ±3 menit) — terkirim ke Alan"
@@ -47,11 +51,6 @@
       "jam": "14:02",
       "agen": "editor",
       "teks": "Mulai remake Kiko versi motion-graphics (referensi IG regas.motion)"
-    },
-    {
-      "jam": "13:51",
-      "agen": "editor",
-      "teks": "Render ulang subtitle selesai: satu kata, font ekstra tebal, background gelap"
     }
   ]
 }
