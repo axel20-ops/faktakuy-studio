@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T01:34:30+07:00",
+  "updated_at": "2026-12-10T01:37:15+07:00",
   "produksi": {
     "aktif": false,
     "judul": "Intro & Watermark Logo FaktaKuy",
-    "tahap": "Selesai",
-    "keterangan": "Intro 2,5 dtk + watermark selesai; contoh final terkirim ke Alan"
+    "tahap": "Dibatalkan",
+    "keterangan": "Alan memutuskan logo intro TIDAK dimasukkan ke video — video langsung mulai dari konten/hook"
   },
   "agen": {
     "editor": {
@@ -13,8 +13,7 @@
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu penilaian Alan atas paket intro+watermark",
-      "menungguACC": true
+      "aktivitas": "Menunggu pilihan hook dari Alan (1/2/3) untuk perbaikan pembuka video"
     },
     "asisten": {
       "status": "siaga",
@@ -39,6 +38,11 @@
   },
   "log": [
     {
+      "jam": "01:37",
+      "agen": "asisten",
+      "teks": "Keputusan Alan: intro logo tidak dipakai di video; fokus perbaiki hook"
+    },
+    {
       "jam": "01:34",
       "agen": "editor",
       "teks": "Intro & watermark SELESAI — contoh final Kiko ber-intro terkirim ke Alan"
@@ -47,11 +51,6 @@
       "jam": "01:29",
       "agen": "editor",
       "teks": "Mulai buat intro & watermark dari logo wordmark pilihan Alan"
-    },
-    {
-      "jam": "14:25",
-      "agen": "editor",
-      "teks": "Sinkronisasi teks SELESAI: 78 kata dipetakan ke timestamp asli, uji frame 5 titik lolos"
     }
   ]
 }
