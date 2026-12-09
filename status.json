@@ -1,56 +1,52 @@
 {
+  "updated_at": "2026-12-09T13:51:18+07:00",
+  "produksi": {
+    "aktif": false,
+    "judul": "Kiko si Wombat — Anime Story Reels",
+    "tahap": "Selesai",
+    "keterangan": "Revisi subtitle selesai & video terkirim ke Alan; menunggu pilihan musik"
+  },
   "agen": {
-    "asisten": {
-      "aktivitas": "Mengawal revisi subtitle sampai terkirim",
-      "status": "bekerja"
-    },
-    "ceo": {
-      "aktivitas": "Memantau progres revisi subtitle",
-      "status": "siaga"
-    },
-    "desainer": {
-      "aktivitas": "Siaga — visual Kiko si Wombat sudah final",
-      "status": "siaga"
-    },
     "editor": {
-      "aktivitas": "Merakit video — render ulang subtitle Kiko si Wombat",
-      "status": "bekerja"
-    },
-    "peneliti": {
-      "aktivitas": "Menunggu topik berikutnya",
-      "status": "siaga"
-    },
-    "penulis": {
-      "aktivitas": "Siaga — naskah Kiko si Wombat sudah final",
-      "status": "siaga"
+      "status": "siaga",
+      "aktivitas": "Revisi subtitle selesai — video sudah terkirim"
     },
     "upload": {
-      "aktivitas": "Menunggu video final untuk paket upload",
-      "status": "siaga"
+      "status": "siaga",
+      "aktivitas": "Menunggu pilihan musik dari Alan: A ceria / B santai / tanpa musik",
+      "menungguACC": true
+    },
+    "asisten": {
+      "status": "siaga",
+      "aktivitas": "Revisi subtitle tuntas, menunggu keputusan musik"
+    },
+    "peneliti": {
+      "status": "siaga",
+      "aktivitas": "Menunggu topik berikutnya"
+    },
+    "penulis": {
+      "status": "siaga",
+      "aktivitas": "Siaga"
+    },
+    "desainer": {
+      "status": "siaga",
+      "aktivitas": "Siaga"
+    },
+    "ceo": {
+      "status": "siaga",
+      "aktivitas": "Memantau — menunggu keputusan musik dari Alan"
     }
   },
   "log": [
     {
-      "agen": "asisten",
-      "jam": "12:54",
-      "teks": "Revisi subtitle diterima dari Alan: satu kata, font tebal, ada background"
-    },
-    {
+      "jam": "13:51",
       "agen": "editor",
-      "jam": "13:02",
-      "teks": "Mulai render ulang subtitle Kiko si Wombat"
+      "teks": "Render ulang subtitle selesai: satu kata, font ekstra tebal, background gelap"
     },
     {
+      "jam": "13:51",
       "agen": "upload",
-      "jam": "13:06",
-      "teks": "Menunggu video final untuk menyiapkan paket upload"
+      "teks": "Menunggu ACC musik dari Alan untuk mix final"
     }
-  ],
-  "produksi": {
-    "aktif": true,
-    "judul": "Kiko si Wombat — Anime Story Reels",
-    "keterangan": "Render ulang subtitle satu kata + font tebal + background",
-    "tahap": "Editing"
-  },
-  "updated_at": "2026-12-09T13:45:27+07:00"
+  ]
 }
