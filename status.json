@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-10T02:30:49+07:00",
+  "updated_at": "2026-12-10T02:41:25+07:00",
   "produksi": {
-    "aktif": true,
+    "aktif": false,
     "judul": "Gurita — 3 Jantung, Darah Biru",
-    "tahap": "Naskah",
-    "keterangan": "Topik nomor 1 pilihan Alan mulai diproduksi (standar baru: hook depan, sinkron Whisper, musik A)"
+    "tahap": "Selesai",
+    "keterangan": "Video final terkirim ke Alan, siap upload (caption + hashtag siap)"
   },
   "agen": {
     "editor": {
       "status": "siaga",
-      "aktivitas": "Mix final selesai — musik A di bawah voiceover"
+      "aktivitas": "Video gurita final selesai"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Paket final siap — menunggu Alan upload"
+      "aktivitas": "Paket upload gurita siap — menunggu Alan upload",
+      "menungguACC": true
     },
     "asisten": {
       "status": "siaga",
@@ -24,8 +25,8 @@
       "aktivitas": "Topik gurita terpilih — riset selesai"
     },
     "penulis": {
-      "status": "bekerja",
-      "aktivitas": "Menulis naskah video gurita"
+      "status": "siaga",
+      "aktivitas": "Naskah gurita selesai"
     },
     "desainer": {
       "status": "siaga",
@@ -38,6 +39,11 @@
   },
   "log": [
     {
+      "jam": "02:41",
+      "agen": "upload",
+      "teks": "Video gurita FINAL selesai (34,5 dtk) — siap upload"
+    },
+    {
       "jam": "02:30",
       "agen": "peneliti",
       "teks": "Alan memilih topik 1: Gurita 3 jantung darah biru — produksi dimulai"
@@ -46,11 +52,6 @@
       "jam": "01:47",
       "agen": "upload",
       "teks": "Video Kiko FINAL selesai (hook + musik A) — siap upload ke TikTok/IG"
-    },
-    {
-      "jam": "01:44",
-      "agen": "editor",
-      "teks": "Hook 'PUP-NYA KUBUS?!' SELESAI — uji frame 6 titik pas semua"
     }
   ]
 }
