@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T02:23:56+07:00",
+  "updated_at": "2026-12-10T02:30:49+07:00",
   "produksi": {
-    "aktif": false,
-    "judul": "Kiko si Wombat — FINAL (Hook + Musik A)",
-    "tahap": "Selesai",
-    "keterangan": "Video final terkirim: hook baru + musik ceria A sudah di-mix. Siap upload!"
+    "aktif": true,
+    "judul": "Gurita — 3 Jantung, Darah Biru",
+    "tahap": "Naskah",
+    "keterangan": "Topik nomor 1 pilihan Alan mulai diproduksi (standar baru: hook depan, sinkron Whisper, musik A)"
   },
   "agen": {
     "editor": {
@@ -21,11 +21,11 @@
     },
     "peneliti": {
       "status": "siaga",
-      "aktivitas": "Menunggu topik berikutnya"
+      "aktivitas": "Topik gurita terpilih — riset selesai"
     },
     "penulis": {
-      "status": "siaga",
-      "aktivitas": "Siaga"
+      "status": "bekerja",
+      "aktivitas": "Menulis naskah video gurita"
     },
     "desainer": {
       "status": "siaga",
@@ -38,6 +38,11 @@
   },
   "log": [
     {
+      "jam": "02:30",
+      "agen": "peneliti",
+      "teks": "Alan memilih topik 1: Gurita 3 jantung darah biru — produksi dimulai"
+    },
+    {
       "jam": "01:47",
       "agen": "upload",
       "teks": "Video Kiko FINAL selesai (hook + musik A) — siap upload ke TikTok/IG"
@@ -46,11 +51,6 @@
       "jam": "01:44",
       "agen": "editor",
       "teks": "Hook 'PUP-NYA KUBUS?!' SELESAI — uji frame 6 titik pas semua"
-    },
-    {
-      "jam": "01:38",
-      "agen": "penulis",
-      "teks": "Hook dipilih Alan: opsi 1 — 'PUP-NYA KUBUS?!'"
     }
   ]
 }
