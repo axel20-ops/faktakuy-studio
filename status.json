@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-09T14:02:52+07:00",
+  "updated_at": "2026-12-09T14:12:14+07:00",
   "produksi": {
-    "aktif": true,
+    "aktif": false,
     "judul": "Kiko si Wombat — Remake Gaya Motion",
-    "tahap": "Editing",
-    "keterangan": "Remake video mengikuti gaya edit video referensi IG: teks raksasa per kata + highlight kuning + kartu putih"
+    "tahap": "Selesai",
+    "keterangan": "Remake gaya motion selesai & terkirim ke Alan untuk dibandingkan"
   },
   "agen": {
     "editor": {
-      "status": "bekerja",
-      "aktivitas": "Remake video Kiko gaya motion-graphics referensi"
+      "status": "siaga",
+      "aktivitas": "Remake gaya motion selesai"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu hasil remake untuk dibandingkan"
+      "aktivitas": "Menunggu penilaian Alan atas remake + pilihan musik",
+      "menungguACC": true
     },
     "asisten": {
       "status": "siaga",
@@ -28,8 +29,8 @@
       "aktivitas": "Siaga"
     },
     "desainer": {
-      "status": "bekerja",
-      "aktivitas": "Menyiapkan aset flat 2D gaya kartu untuk remake"
+      "status": "siaga",
+      "aktivitas": "Remake gaya motion selesai"
     },
     "ceo": {
       "status": "siaga",
@@ -37,6 +38,11 @@
     }
   },
   "log": [
+    {
+      "jam": "14:12",
+      "agen": "editor",
+      "teks": "Remake Kiko gaya motion SELESAI (render 2D cuma ±3 menit) — terkirim ke Alan"
+    },
     {
       "jam": "14:02",
       "agen": "editor",
@@ -46,11 +52,6 @@
       "jam": "13:51",
       "agen": "editor",
       "teks": "Render ulang subtitle selesai: satu kata, font ekstra tebal, background gelap"
-    },
-    {
-      "jam": "13:51",
-      "agen": "upload",
-      "teks": "Menunggu ACC musik dari Alan untuk mix final"
     }
   ]
 }
