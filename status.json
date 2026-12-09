@@ -1,0 +1,56 @@
+{
+  "agen": {
+    "asisten": {
+      "aktivitas": "Mengawal revisi subtitle sampai terkirim",
+      "status": "bekerja"
+    },
+    "ceo": {
+      "aktivitas": "Memantau progres revisi subtitle",
+      "status": "siaga"
+    },
+    "desainer": {
+      "aktivitas": "Siaga — visual Kiko si Wombat sudah final",
+      "status": "siaga"
+    },
+    "editor": {
+      "aktivitas": "Merakit video — render ulang subtitle Kiko si Wombat",
+      "status": "bekerja"
+    },
+    "peneliti": {
+      "aktivitas": "Menunggu topik berikutnya",
+      "status": "siaga"
+    },
+    "penulis": {
+      "aktivitas": "Siaga — naskah Kiko si Wombat sudah final",
+      "status": "siaga"
+    },
+    "upload": {
+      "aktivitas": "Menunggu video final untuk paket upload",
+      "status": "siaga"
+    }
+  },
+  "log": [
+    {
+      "agen": "asisten",
+      "jam": "12:54",
+      "teks": "Revisi subtitle diterima dari Alan: satu kata, font tebal, ada background"
+    },
+    {
+      "agen": "editor",
+      "jam": "13:02",
+      "teks": "Mulai render ulang subtitle Kiko si Wombat"
+    },
+    {
+      "agen": "upload",
+      "jam": "13:06",
+      "teks": "Menunggu video final untuk menyiapkan paket upload"
+    }
+  ],
+  "produksi": {
+    "aktif": true,
+    "judul": "Kiko si Wombat — Anime Story Reels",
+    "keterangan": "Render ulang subtitle satu kata + font tebal + background",
+    "tahap": "Editing"
+  },
+  "updated_at": "2026-12-09T13:13:04+07:00"
+}
