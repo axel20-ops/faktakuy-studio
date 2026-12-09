@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-10T01:38:00+07:00",
+  "updated_at": "2026-12-10T01:44:09+07:00",
   "produksi": {
-    "aktif": true,
+    "aktif": false,
     "judul": "Kiko si Wombat — Hook Baru 'PUP-NYA KUBUS?!'",
-    "tahap": "Editing",
-    "keterangan": "Pembuka diganti hook fakta mengejutkan pilihan Alan (opsi 1), tanpa intro logo"
+    "tahap": "Selesai",
+    "keterangan": "Hook baru terpasang & terverifikasi, terkirim ke Alan"
   },
   "agen": {
     "editor": {
-      "status": "bekerja",
-      "aktivitas": "Memasang hook baru di pembuka video Kiko"
+      "status": "siaga",
+      "aktivitas": "Hook baru selesai — video langsung dibuka fakta mengejutkan"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu versi hook baru untuk dinilai Alan"
+      "aktivitas": "Menunggu penilaian Alan atas hook baru + pilihan musik",
+      "menungguACC": true
     },
     "asisten": {
       "status": "siaga",
@@ -24,8 +25,8 @@
       "aktivitas": "Menunggu topik berikutnya"
     },
     "penulis": {
-      "status": "bekerja",
-      "aktivitas": "Menulis & merekam line hook baru (suara Aria)"
+      "status": "siaga",
+      "aktivitas": "Line hook selesai direkam"
     },
     "desainer": {
       "status": "siaga",
@@ -38,6 +39,11 @@
   },
   "log": [
     {
+      "jam": "01:44",
+      "agen": "editor",
+      "teks": "Hook 'PUP-NYA KUBUS?!' SELESAI — uji frame 6 titik pas semua"
+    },
+    {
       "jam": "01:38",
       "agen": "penulis",
       "teks": "Hook dipilih Alan: opsi 1 — 'PUP-NYA KUBUS?!'"
@@ -46,11 +52,6 @@
       "jam": "01:37",
       "agen": "asisten",
       "teks": "Keputusan Alan: intro logo tidak dipakai di video; fokus perbaiki hook"
-    },
-    {
-      "jam": "01:34",
-      "agen": "editor",
-      "teks": "Intro & watermark SELESAI — contoh final Kiko ber-intro terkirim ke Alan"
     }
   ]
 }
