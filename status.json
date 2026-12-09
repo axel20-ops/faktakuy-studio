@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-09T13:51:18+07:00",
+  "updated_at": "2026-12-09T14:02:52+07:00",
   "produksi": {
-    "aktif": false,
-    "judul": "Kiko si Wombat — Anime Story Reels",
-    "tahap": "Selesai",
-    "keterangan": "Revisi subtitle selesai & video terkirim ke Alan; menunggu pilihan musik"
+    "aktif": true,
+    "judul": "Kiko si Wombat — Remake Gaya Motion",
+    "tahap": "Editing",
+    "keterangan": "Remake video mengikuti gaya edit video referensi IG: teks raksasa per kata + highlight kuning + kartu putih"
   },
   "agen": {
     "editor": {
-      "status": "siaga",
-      "aktivitas": "Revisi subtitle selesai — video sudah terkirim"
+      "status": "bekerja",
+      "aktivitas": "Remake video Kiko gaya motion-graphics referensi"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu pilihan musik dari Alan: A ceria / B santai / tanpa musik",
-      "menungguACC": true
+      "aktivitas": "Menunggu hasil remake untuk dibandingkan"
     },
     "asisten": {
       "status": "siaga",
@@ -29,8 +28,8 @@
       "aktivitas": "Siaga"
     },
     "desainer": {
-      "status": "siaga",
-      "aktivitas": "Siaga"
+      "status": "bekerja",
+      "aktivitas": "Menyiapkan aset flat 2D gaya kartu untuk remake"
     },
     "ceo": {
       "status": "siaga",
@@ -38,6 +37,11 @@
     }
   },
   "log": [
+    {
+      "jam": "14:02",
+      "agen": "editor",
+      "teks": "Mulai remake Kiko versi motion-graphics (referensi IG regas.motion)"
+    },
     {
       "jam": "13:51",
       "agen": "editor",
