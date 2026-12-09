@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-09T14:25:01+07:00",
+  "updated_at": "2026-12-10T01:29:20+07:00",
   "produksi": {
-    "aktif": false,
-    "judul": "Kiko si Wombat — Perbaikan Sinkronisasi Teks",
-    "tahap": "Selesai",
-    "keterangan": "Timing teks sudah sinkron voiceover (uji 5 titik frame lolos) & terkirim ke Alan"
+    "aktif": true,
+    "judul": "Intro & Watermark Logo FaktaKuy",
+    "tahap": "Editing",
+    "keterangan": "Logo wordmark dijadikan intro video 2,5 detik + watermark, dicoba ke video Kiko"
   },
   "agen": {
     "editor": {
-      "status": "siaga",
-      "aktivitas": "Perbaikan sinkronisasi selesai — timing per kata asli dari audio"
+      "status": "bekerja",
+      "aktivitas": "Membuat intro logo + watermark untuk video FaktaKuy"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu penilaian Alan + pilihan musik (A/B/tanpa)",
-      "menungguACC": true
+      "aktivitas": "Menunggu contoh final ber-intro untuk dinilai Alan"
     },
     "asisten": {
       "status": "siaga",
@@ -29,8 +28,8 @@
       "aktivitas": "Siaga"
     },
     "desainer": {
-      "status": "siaga",
-      "aktivitas": "Remake gaya motion selesai"
+      "status": "bekerja",
+      "aktivitas": "Menyiapkan aset logo untuk intro & watermark"
     },
     "ceo": {
       "status": "siaga",
@@ -38,6 +37,11 @@
     }
   },
   "log": [
+    {
+      "jam": "01:29",
+      "agen": "editor",
+      "teks": "Mulai buat intro & watermark dari logo wordmark pilihan Alan"
+    },
     {
       "jam": "14:25",
       "agen": "editor",
@@ -47,11 +51,6 @@
       "jam": "14:18",
       "agen": "editor",
       "teks": "Perbaikan sinkronisasi teks dimulai — pakai timing asli per kata dari audio"
-    },
-    {
-      "jam": "14:12",
-      "agen": "editor",
-      "teks": "Remake Kiko gaya motion SELESAI (render 2D cuma ±3 menit) — terkirim ke Alan"
     }
   ]
 }
