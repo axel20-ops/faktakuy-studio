@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-10T01:44:09+07:00",
+  "updated_at": "2026-12-10T01:47:46+07:00",
   "produksi": {
     "aktif": false,
-    "judul": "Kiko si Wombat — Hook Baru 'PUP-NYA KUBUS?!'",
+    "judul": "Kiko si Wombat — FINAL (Hook + Musik A)",
     "tahap": "Selesai",
-    "keterangan": "Hook baru terpasang & terverifikasi, terkirim ke Alan"
+    "keterangan": "Video final terkirim: hook baru + musik ceria A sudah di-mix. Siap upload!"
   },
   "agen": {
     "editor": {
       "status": "siaga",
-      "aktivitas": "Hook baru selesai — video langsung dibuka fakta mengejutkan"
+      "aktivitas": "Mix final selesai — musik A di bawah voiceover"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu penilaian Alan atas hook baru + pilihan musik",
-      "menungguACC": true
+      "aktivitas": "Paket final siap — menunggu Alan upload"
     },
     "asisten": {
       "status": "siaga",
@@ -26,7 +25,7 @@
     },
     "penulis": {
       "status": "siaga",
-      "aktivitas": "Line hook selesai direkam"
+      "aktivitas": "Siaga"
     },
     "desainer": {
       "status": "siaga",
@@ -39,6 +38,11 @@
   },
   "log": [
     {
+      "jam": "01:47",
+      "agen": "upload",
+      "teks": "Video Kiko FINAL selesai (hook + musik A) — siap upload ke TikTok/IG"
+    },
+    {
       "jam": "01:44",
       "agen": "editor",
       "teks": "Hook 'PUP-NYA KUBUS?!' SELESAI — uji frame 6 titik pas semua"
@@ -47,11 +51,6 @@
       "jam": "01:38",
       "agen": "penulis",
       "teks": "Hook dipilih Alan: opsi 1 — 'PUP-NYA KUBUS?!'"
-    },
-    {
-      "jam": "01:37",
-      "agen": "asisten",
-      "teks": "Keputusan Alan: intro logo tidak dipakai di video; fokus perbaiki hook"
     }
   ]
 }
