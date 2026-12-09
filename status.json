@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-10T01:37:15+07:00",
+  "updated_at": "2026-12-10T01:38:00+07:00",
   "produksi": {
-    "aktif": false,
-    "judul": "Intro & Watermark Logo FaktaKuy",
-    "tahap": "Dibatalkan",
-    "keterangan": "Alan memutuskan logo intro TIDAK dimasukkan ke video — video langsung mulai dari konten/hook"
+    "aktif": true,
+    "judul": "Kiko si Wombat — Hook Baru 'PUP-NYA KUBUS?!'",
+    "tahap": "Editing",
+    "keterangan": "Pembuka diganti hook fakta mengejutkan pilihan Alan (opsi 1), tanpa intro logo"
   },
   "agen": {
     "editor": {
-      "status": "siaga",
-      "aktivitas": "Intro & watermark selesai — komposisi intro siap pakai ulang"
+      "status": "bekerja",
+      "aktivitas": "Memasang hook baru di pembuka video Kiko"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu pilihan hook dari Alan (1/2/3) untuk perbaikan pembuka video"
+      "aktivitas": "Menunggu versi hook baru untuk dinilai Alan"
     },
     "asisten": {
       "status": "siaga",
@@ -24,8 +24,8 @@
       "aktivitas": "Menunggu topik berikutnya"
     },
     "penulis": {
-      "status": "siaga",
-      "aktivitas": "Siaga"
+      "status": "bekerja",
+      "aktivitas": "Menulis & merekam line hook baru (suara Aria)"
     },
     "desainer": {
       "status": "siaga",
@@ -38,6 +38,11 @@
   },
   "log": [
     {
+      "jam": "01:38",
+      "agen": "penulis",
+      "teks": "Hook dipilih Alan: opsi 1 — 'PUP-NYA KUBUS?!'"
+    },
+    {
       "jam": "01:37",
       "agen": "asisten",
       "teks": "Keputusan Alan: intro logo tidak dipakai di video; fokus perbaiki hook"
@@ -46,11 +51,6 @@
       "jam": "01:34",
       "agen": "editor",
       "teks": "Intro & watermark SELESAI — contoh final Kiko ber-intro terkirim ke Alan"
-    },
-    {
-      "jam": "01:29",
-      "agen": "editor",
-      "teks": "Mulai buat intro & watermark dari logo wordmark pilihan Alan"
     }
   ]
 }
