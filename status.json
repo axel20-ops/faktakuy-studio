@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T02:41:25+07:00",
+  "updated_at": "2026-12-10T13:15:07+07:00",
   "produksi": {
-    "aktif": false,
-    "judul": "Gurita — 3 Jantung, Darah Biru",
-    "tahap": "Selesai",
-    "keterangan": "Video final terkirim ke Alan, siap upload (caption + hashtag siap)"
+    "aktif": true,
+    "judul": "Berang-Berang — topik dari Alan",
+    "tahap": "Riset",
+    "keterangan": "Produksi video fakta unik berang-berang dimulai (topik pemberian Alan)"
   },
   "agen": {
     "editor": {
@@ -13,16 +13,15 @@
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Paket upload gurita siap — menunggu Alan upload",
-      "menungguACC": true
+      "aktivitas": "Menunggu video berang-berang selesai"
     },
     "asisten": {
       "status": "siaga",
       "aktivitas": "Revisi subtitle tuntas, menunggu keputusan musik"
     },
     "peneliti": {
-      "status": "siaga",
-      "aktivitas": "Topik gurita terpilih — riset selesai"
+      "status": "bekerja",
+      "aktivitas": "Memverifikasi fakta unik berang-berang"
     },
     "penulis": {
       "status": "siaga",
@@ -39,6 +38,11 @@
   },
   "log": [
     {
+      "jam": "13:15",
+      "agen": "peneliti",
+      "teks": "Topik dari Alan: berang-berang — produksi dimulai, verifikasi fakta berjalan"
+    },
+    {
       "jam": "02:41",
       "agen": "upload",
       "teks": "Video gurita FINAL selesai (34,5 dtk) — siap upload"
@@ -47,11 +51,6 @@
       "jam": "02:30",
       "agen": "peneliti",
       "teks": "Alan memilih topik 1: Gurita 3 jantung darah biru — produksi dimulai"
-    },
-    {
-      "jam": "01:47",
-      "agen": "upload",
-      "teks": "Video Kiko FINAL selesai (hook + musik A) — siap upload ke TikTok/IG"
     }
   ]
 }
