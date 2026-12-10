@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-10T13:15:07+07:00",
+  "updated_at": "2026-12-10T13:27:45+07:00",
   "produksi": {
-    "aktif": true,
-    "judul": "Berang-Berang — topik dari Alan",
-    "tahap": "Riset",
-    "keterangan": "Produksi video fakta unik berang-berang dimulai (topik pemberian Alan)"
+    "aktif": false,
+    "judul": "Berang-Berang — Pegangan Tangan & Batu Favorit",
+    "tahap": "Selesai",
+    "keterangan": "Video final terkirim ke Alan, siap upload (caption + hashtag siap)"
   },
   "agen": {
     "editor": {
       "status": "siaga",
-      "aktivitas": "Video gurita final selesai"
+      "aktivitas": "Video berang-berang final selesai"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Menunggu video berang-berang selesai"
+      "aktivitas": "Paket upload berang-berang siap — menunggu Alan upload",
+      "menungguACC": true
     },
     "asisten": {
       "status": "siaga",
       "aktivitas": "Revisi subtitle tuntas, menunggu keputusan musik"
     },
     "peneliti": {
-      "status": "bekerja",
-      "aktivitas": "Memverifikasi fakta unik berang-berang"
+      "status": "siaga",
+      "aktivitas": "Fakta berang-berang terverifikasi & sudah diproduksi"
     },
     "penulis": {
       "status": "siaga",
@@ -38,6 +39,11 @@
   },
   "log": [
     {
+      "jam": "13:27",
+      "agen": "upload",
+      "teks": "Video berang-berang FINAL selesai (37,7 dtk) — siap upload"
+    },
+    {
       "jam": "13:15",
       "agen": "peneliti",
       "teks": "Topik dari Alan: berang-berang — produksi dimulai, verifikasi fakta berjalan"
@@ -46,11 +52,6 @@
       "jam": "02:41",
       "agen": "upload",
       "teks": "Video gurita FINAL selesai (34,5 dtk) — siap upload"
-    },
-    {
-      "jam": "02:30",
-      "agen": "peneliti",
-      "teks": "Alan memilih topik 1: Gurita 3 jantung darah biru — produksi dimulai"
     }
   ]
 }
