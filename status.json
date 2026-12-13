@@ -1,47 +1,22 @@
 {
-  "updated_at": "2026-12-13T14:46:15+07:00",
+  "updated_at": "2026-12-13T14:53:00+07:00",
   "produksi": {
     "aktif": false,
-    "judul": "Video 09 — Kucing Mendarat Pakai Kaki",
+    "judul": "Video 10 — Flamingo Tidur Satu Kaki (2.5D Parallax)",
     "tahap": "Selesai",
-    "keterangan": "Video 09 kucing refleks righting final selesai, menunggu ACC Alan"
+    "keterangan": "Video 10 flamingo gaya 2.5D parallax final selesai, menunggu ACC Alan"
   },
   "agen": {
-    "ceo": {
-      "status": "siaga",
-      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
-    },
-    "asisten": {
-      "status": "siaga",
-      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
-    },
-    "peneliti": {
-      "status": "siaga",
-      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
-    },
-    "penulis": {
-      "status": "siaga",
-      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
-    },
-    "desainer": {
-      "status": "siaga",
-      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
-    },
-    "editor": {
-      "status": "siaga",
-      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
-    },
-    "upload": {
-      "status": "siaga",
-      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan",
-      "menungguACC": true
-    }
+    "ceo": {"status": "siaga", "aktivitas": "Video 10 flamingo selesai, menunggu ACC Alan"},
+    "asisten": {"status": "siaga", "aktivitas": "Video 10 flamingo selesai, menunggu ACC Alan"},
+    "peneliti": {"status": "siaga", "aktivitas": "Video 10 flamingo selesai, menunggu ACC Alan"},
+    "penulis": {"status": "siaga", "aktivitas": "Video 10 flamingo selesai, menunggu ACC Alan"},
+    "desainer": {"status": "siaga", "aktivitas": "Video 10 flamingo selesai, menunggu ACC Alan"},
+    "editor": {"status": "siaga", "aktivitas": "Video 10 flamingo selesai, menunggu ACC Alan"},
+    "upload": {"status": "siaga", "aktivitas": "Video 10 flamingo selesai, menunggu ACC Alan", "menungguACC": true}
   },
   "log": [
-    {
-      "jam": "14:46",
-      "agen": "editor",
-      "teks": "Video 09 kucing final selesai, menunggu ACC Alan"
-    }
+    {"jam": "14:53", "agen": "editor", "teks": "Video 10 flamingo 2.5D final selesai, menunggu ACC Alan"},
+    {"jam": "14:46", "agen": "editor", "teks": "Video 09 kucing final selesai, menunggu ACC Alan"}
   ]
 }
