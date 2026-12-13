@@ -1,46 +1,47 @@
 {
-  "updated_at": "2026-12-13T13:47:34+07:00",
+  "updated_at": "2026-12-13T13:53:46+07:00",
   "produksi": {
-    "aktif": true,
+    "aktif": false,
     "judul": "Video 08 — Darah Mammoth Antidingin",
-    "tahap": "Render",
-    "keterangan": "Render final video 08 mammoth jalan 1080x1920"
+    "tahap": "Selesai",
+    "keterangan": "Video 08 mammoth antidingin final selesai, menunggu ACC Alan"
   },
   "agen": {
     "ceo": {
-      "status": "bekerja",
-      "aktivitas": "Produksi video 08 mammoth jalan"
+      "status": "siaga",
+      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
     },
     "asisten": {
-      "status": "bekerja",
-      "aktivitas": "Koordinasi produksi video 08"
+      "status": "siaga",
+      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
     },
     "peneliti": {
-      "status": "bekerja",
-      "aktivitas": "Fakta hemoglobin mammoth terverifikasi"
+      "status": "siaga",
+      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
     },
     "penulis": {
-      "status": "bekerja",
-      "aktivitas": "Naskah VO Aria video 08"
+      "status": "siaga",
+      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
     },
     "desainer": {
-      "status": "bekerja",
-      "aktivitas": "Visual mammoth jalan Colab Blender"
+      "status": "siaga",
+      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
     },
     "editor": {
-      "status": "bekerja",
-      "aktivitas": "Render final video 08 mammoth jalan 1080x1920"
+      "status": "siaga",
+      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Caption disiapkan, belum publish"
+      "aktivitas": "Video 08 selesai, menunggu ACC Alan",
+      "menungguACC": true
     }
   },
   "log": [
     {
-      "jam": "13:47",
+      "jam": "13:53",
       "agen": "editor",
-      "teks": "Render final video 08 mammoth jalan 1080x1920"
+      "teks": "Video 08 mammoth antidingin final selesai, menunggu ACC Alan"
     }
   ]
 }
