@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-12-13T13:53:46+07:00",
+  "updated_at": "2026-12-13T14:46:15+07:00",
   "produksi": {
     "aktif": false,
-    "judul": "Video 08 — Darah Mammoth Antidingin",
+    "judul": "Video 09 — Kucing Mendarat Pakai Kaki",
     "tahap": "Selesai",
-    "keterangan": "Video 08 mammoth antidingin final selesai, menunggu ACC Alan"
+    "keterangan": "Video 09 kucing refleks righting final selesai, menunggu ACC Alan"
   },
   "agen": {
     "ceo": {
       "status": "siaga",
-      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
+      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
     },
     "asisten": {
       "status": "siaga",
-      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
+      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
     },
     "peneliti": {
       "status": "siaga",
-      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
+      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
     },
     "penulis": {
       "status": "siaga",
-      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
+      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
     },
     "desainer": {
       "status": "siaga",
-      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
+      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
     },
     "editor": {
       "status": "siaga",
-      "aktivitas": "Video 08 selesai, menunggu ACC Alan"
+      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan"
     },
     "upload": {
       "status": "siaga",
-      "aktivitas": "Video 08 selesai, menunggu ACC Alan",
+      "aktivitas": "Video 09 kucing selesai, menunggu ACC Alan",
       "menungguACC": true
     }
   },
   "log": [
     {
-      "jam": "13:53",
+      "jam": "14:46",
       "agen": "editor",
-      "teks": "Video 08 mammoth antidingin final selesai, menunggu ACC Alan"
+      "teks": "Video 09 kucing final selesai, menunggu ACC Alan"
     }
   ]
 }
