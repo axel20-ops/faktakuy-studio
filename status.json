@@ -1,22 +1,46 @@
 {
-  "updated_at": "2026-12-12T04:08:42+07:00",
+  "updated_at": "2026-12-13T13:40:31+07:00",
   "produksi": {
-    "aktif": false,
-    "judul": "Madu 3.000 Tahun — Mitos vs Sains",
-    "tahap": "Selesai",
-    "keterangan": "Video 06 final selesai (32 dtk), QA motionmaxxing lolos, siap ACC Alan"
+    "aktif": true,
+    "judul": "Video 08 — Darah Mammoth Antidingin",
+    "tahap": "Riset",
+    "keterangan": "Fakta darah mammoth antidingin terverifikasi, mulai naskah video 08"
   },
   "agen": {
-    "ceo": {"status": "siaga", "aktivitas": "Video madu selesai, menunggu ACC Alan"},
-    "asisten": {"status": "siaga", "aktivitas": "Produksi madu ditutup rapi"},
-    "peneliti": {"status": "siaga", "aktivitas": "Fakta madu terverifikasi & sudah diproduksi"},
-    "penulis": {"status": "siaga", "aktivitas": "Naskah madu selesai"},
-    "desainer": {"status": "siaga", "aktivitas": "Visual 6 adegan madu selesai"},
-    "editor": {"status": "siaga", "aktivitas": "Render madu final + QA lolos"},
-    "upload": {"status": "siaga", "aktivitas": "Caption madu siap — menunggu ACC Alan", "menungguACC": true}
+    "ceo": {
+      "status": "bekerja",
+      "aktivitas": "Produksi video 08 mammoth jalan"
+    },
+    "asisten": {
+      "status": "bekerja",
+      "aktivitas": "Koordinasi produksi video 08"
+    },
+    "peneliti": {
+      "status": "bekerja",
+      "aktivitas": "Fakta hemoglobin mammoth terverifikasi"
+    },
+    "penulis": {
+      "status": "bekerja",
+      "aktivitas": "Naskah VO Aria video 08"
+    },
+    "desainer": {
+      "status": "bekerja",
+      "aktivitas": "Visual mammoth jalan Colab Blender"
+    },
+    "editor": {
+      "status": "bekerja",
+      "aktivitas": "Fakta darah mammoth antidingin terverifikasi, mulai naskah video 08"
+    },
+    "upload": {
+      "status": "siaga",
+      "aktivitas": "Caption disiapkan, belum publish"
+    }
   },
   "log": [
-    {"jam": "04:08", "agen": "editor", "teks": "Video madu FINAL selesai (32 dtk) — QA motionmaxxing lolos"},
-    {"jam": "04:00", "agen": "ceo", "teks": "Produksi video madu 3.000 tahun dimulai (motionmaxxing)"}
+    {
+      "jam": "13:40",
+      "agen": "editor",
+      "teks": "Fakta darah mammoth antidingin terverifikasi, mulai naskah video 08"
+    }
   ]
 }
