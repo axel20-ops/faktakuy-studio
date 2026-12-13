@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T13:40:31+07:00",
+  "updated_at": "2026-12-13T13:42:12+07:00",
   "produksi": {
     "aktif": true,
     "judul": "Video 08 — Darah Mammoth Antidingin",
-    "tahap": "Riset",
-    "keterangan": "Fakta darah mammoth antidingin terverifikasi, mulai naskah video 08"
+    "tahap": "Visual",
+    "keterangan": "Merakit visual mammoth jalan Colab + subtitle Whisper video 08"
   },
   "agen": {
     "ceo": {
@@ -29,7 +29,7 @@
     },
     "editor": {
       "status": "bekerja",
-      "aktivitas": "Fakta darah mammoth antidingin terverifikasi, mulai naskah video 08"
+      "aktivitas": "Merakit visual mammoth jalan Colab + subtitle Whisper video 08"
     },
     "upload": {
       "status": "siaga",
@@ -38,9 +38,9 @@
   },
   "log": [
     {
-      "jam": "13:40",
+      "jam": "13:42",
       "agen": "editor",
-      "teks": "Fakta darah mammoth antidingin terverifikasi, mulai naskah video 08"
+      "teks": "Merakit visual mammoth jalan Colab + subtitle Whisper video 08"
     }
   ]
 }
